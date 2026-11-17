@@ -1,6 +1,6 @@
 ## 1.1.0
 
-<img src="https://flagcdn.com/20x15/gb.png" width="20" height="15" alt="GB"> EN: <img src="https://flagcdn.com/20x15/us.png" width="20" height="15" alt="US">
+EN <img src="https://flagcdn.com/20x15/us.png" width="20" height="15" alt="US">
 **Modules and themes**
 - The main package is now the editor, all basic widgets and the **Techno** theme. Extras are separate packages: choose them in the installer or install, update and remove them later in *Settings → Modules*.
 - New module **Now playing (Spotify)** — track name from the Spotify desktop app, no login or API key. *Hide when no music* option; the template's wave now moves.
@@ -25,7 +25,7 @@
 **Other**
 - License and usage terms, third-party notices and a FAQ.
 
-<img src="https://flagcdn.com/20x15/ru.png" width="20" height="15" alt="RU"> RU: <img src="https://flagcdn.com/20x15/ru.png" width="20" height="15" alt="RU">
+RU <img src="https://flagcdn.com/20x15/ru.png" width="20" height="15" alt="RU">
 **Модули и темы**
 - Основной пакет теперь — редактор, все базовые виджеты и тема **Techno**. Остальное — отдельные пакеты: выберите их в установщике или ставьте, обновляйте и удаляйте позже в «Настройки → Модули».
 - Новый модуль **«Сейчас играет (Spotify)»** — название трека из приложения Spotify, без входа и ключей. Настройка «Скрыть, когда нет музыки»; волна в шаблоне теперь движется.
@@ -52,8 +52,8 @@
 
 ## 1.0.0
 
-<img src="https://flagcdn.com/20x15/gb.png" width="20" height="15" alt="GB"> EN: <img src="https://flagcdn.com/20x15/us.png" width="20" height="15" alt="US">
+EN <img src="https://flagcdn.com/20x15/us.png" width="20" height="15" alt="US">
 First release: visual overlay editor · text, rotating text, counters (Twitch / YouTube, summed or separate) · countdown timer · stopwatch with a global hotkey · chat · your own SVG backgrounds with per-layer effects · view rotation · templates · start with Windows or with OBS / Streamlabs · English / Russian.
 
-<img src="https://flagcdn.com/20x15/ru.png" width="20" height="15" alt="RU"> RU: <img src="https://flagcdn.com/20x15/ru.png" width="20" height="15" alt="RU">
+RU <img src="https://flagcdn.com/20x15/ru.png" width="20" height="15" alt="RU">
 Первый выпуск: визуальный редактор оверлеев · тексты, сменяющиеся тексты, счётчики (Twitch / YouTube, суммой или по отдельности) · таймер обратного отсчёта · секундомер с глобальной клавишей · чат · свои SVG-фоны с эффектами по слоям · ротация видов · шаблоны · автозапуск с Windows или с OBS / Streamlabs · английский / русский.
