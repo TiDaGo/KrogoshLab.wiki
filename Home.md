@@ -5,7 +5,7 @@ EN <img src="https://flagcdn.com/20x15/us.png" width="20" height="15" alt="US">
 - **[[What's new|Whats-new]]** — changes in each version
 - **[[FAQ]]** — OBS source settings, subtitles, where your data is stored
 - **[[Roadmap]]** — what is planned
-- **[[License]]** · **[[Third-party notices|Third-party-notices]]**
+- **[[License]]** · **[[Third-party notices|Third-party-notices]]** · **[[Security]]** — how to report a vulnerability
 
 Support the project: **[Boosty](https://boosty.to/krogosh/donate)**
 
@@ -16,6 +16,6 @@ RU <img src="https://flagcdn.com/20x15/ru.png" width="20" height="15" alt="RU">
 - **[[Что нового|Whats-new]]** — изменения в каждой версии
 - **[[Частые вопросы|FAQ]]** — настройки источника в OBS, субтитры, где хранятся данные
 - **[[План развития|Roadmap]]** — что планируется
-- **[[Лицензия|License]]** · **[[Компоненты третьих лиц|Third-party-notices]]**
+- **[[Лицензия|License]]** · **[[Компоненты третьих лиц|Third-party-notices]]** · **[[Безопасность|Security]]** — как сообщить об уязвимости
 
 Поддержать проект: **[Boosty](https://boosty.to/krogosh/donate)**

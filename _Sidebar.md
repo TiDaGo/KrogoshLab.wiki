@@ -7,5 +7,6 @@
 - [[Roadmap / План развития|Roadmap]]
 - [[License / Лицензия|License]]
 - [[Third-party notices / Компоненты третьих лиц|Third-party-notices]]
+- [[Security / Безопасность|Security]]
 
 [♥ Boosty](https://boosty.to/krogosh/donate)
