@@ -62,25 +62,29 @@ RU <img src="https://flagcdn.com/20x15/ru.png" width="20" height="15" alt="RU">
 - Наборы эмоций, переключаемые горячими клавишами (радость, злость, …)
 - *Позже:* рассматривается отслеживание лица по веб-камере (как у VTuber)
 
-## 🔜 4. Keyboard & mouse display / Отображение нажатий клавиш и мыши
+## 🛠 4. Keyboard & mouse display / Отображение нажатий клавиш и мыши
 
 EN <img src="https://flagcdn.com/20x15/us.png" width="20" height="15" alt="US">
 Show which keys and mouse buttons you press — for gameplay tutorials, speedruns and rhythm games.
-- Layouts: WASD + mouse, full keyboard, gamepad-style, custom keys on your own SVG
-- Pressed-key highlight, press counter (APM / KPS)
-- **Privacy:** only the keys you choose are shown, nothing is recorded or sent anywhere; a hotkey hides the display instantly (e.g. while typing a password)
+- ✅ Keyboard (QWERTY) and mouse: buttons, wheel and movement; choose the keys on a small keyboard in the widget settings
+- ✅ Two modes: all chosen keys dimmed with the pressed ones lit, or only the pressed keys
+- ✅ **Privacy:** only the keys you choose leave KrogosLab and only while the widget is on screen; nothing is recorded
+- Gamepad-style layout, custom keys on your own SVG
+- Press counter (APM / KPS), a hotkey that hides the display instantly (e.g. while typing a password)
 
 RU <img src="https://flagcdn.com/20x15/ru.png" width="20" height="15" alt="RU">
 Показ нажимаемых клавиш и кнопок мыши — для обучающих видео, спидранов и ритм-игр.
-- Раскладки: WASD + мышь, полная клавиатура, геймпад, свои клавиши на своём SVG
-- Подсветка нажатой клавиши, счётчик нажатий (APM / KPS)
-- **Конфиденциальность:** показываются только выбранные вами клавиши, ничего не записывается и никуда не отправляется; горячая клавиша мгновенно скрывает показ (например, при вводе пароля)
+- ✅ Клавиатура (QWERTY) и мышь: кнопки, колесо и движение; клавиши выбираются на мини-клавиатуре в настройках виджета
+- ✅ Два режима: все выбранные клавиши бледно, а нажатые подсвечиваются, или только нажатые
+- ✅ **Конфиденциальность:** из KrogosLab уходят только выбранные клавиши и только пока виджет на экране; ничего не записывается
+- Раскладка в стиле геймпада, свои клавиши на своём SVG
+- Счётчик нажатий (APM / KPS), горячая клавиша, мгновенно скрывающая показ (например, при вводе пароля)
 
 ## 🛠 5. Live bilingual subtitles RU ⇄ EN / Живые двуязычные субтитры RU ⇄ EN
 
 EN <img src="https://flagcdn.com/20x15/us.png" width="20" height="15" alt="US">
 Speech recognition and translation shown as subtitles — for streams with foreign viewers or guests. Designed to run free of charge, even on a busy or modest PC. Comes as a separate module.
-- ✅ Several audio sources at once: your microphone, all sound of an output device, or one application (Discord, a browser…) — game sound and music stay out
+- ✅ Several audio sources at once: your microphone, all sound of an output device, or one application (a call app, a browser…) — game sound and music stay out
 - ✅ Automatic language detection RU / EN per phrase and translation in the right direction: Russian → English, English → Russian
 - ✅ **Cloud** engine (Groq free tier, your own key) — best quality, almost no load on the PC
 - ✅ Subtitles widget: speaker names and colors, original + translation or translation only, fonts and plates
@@ -89,12 +93,12 @@ Speech recognition and translation shown as subtitles — for streams with forei
 - ✅ **Local light** engine (Vosk + Opus-MT) — offline, runs on modest hardware
 - ✅ **Local Whisper** engine — offline, high quality for PCs with a good GPU
 - ✅ Engine order and on/off are set by you; automatic fallback: if an engine can't process a phrase (no key or model, limit reached, no internet), the next one does
-- ✅ Speech is processed only while an overlay with subtitles is visible in OBS, or during a test started in the settings
+- ✅ Speech is processed only while an overlay with subtitles is on air, or during a test started in the settings
 - ✅ **Live line**: the text is typed while the person speaks and becomes final when the phrase ends — handy for long speech (Vosk, or Whisper on the GPU)
 
 RU <img src="https://flagcdn.com/20x15/ru.png" width="20" height="15" alt="RU">
 Распознавание речи и перевод в виде субтитров — для стримов с иностранными зрителями или гостями. Задумано бесплатным, в том числе на загруженном или слабом ПК. Ставится отдельным модулем.
-- ✅ Несколько источников звука одновременно: ваш микрофон, весь звук устройства вывода или одно приложение (Discord, браузер…) — игра и музыка в субтитры не попадают
+- ✅ Несколько источников звука одновременно: ваш микрофон, весь звук устройства вывода или одно приложение (мессенджер, браузер…) — игра и музыка в субтитры не попадают
 - ✅ Автоопределение языка RU / EN для каждой фразы и перевод в нужную сторону: русский → английский, английский → русский
 - ✅ **Облачный** движок (бесплатный тариф Groq, ваш ключ) — лучшее качество, почти без нагрузки на ПК
 - ✅ Виджет «Субтитры»: имена и цвета говорящих, перевод с оригиналом или только перевод, шрифты и плашки
@@ -103,22 +107,26 @@ RU <img src="https://flagcdn.com/20x15/ru.png" width="20" height="15" alt="RU">
 - ✅ **Локальный лёгкий** движок (Vosk + Opus-MT) — без интернета, работает на слабом железе
 - ✅ **Локальный Whisper** — без интернета, высокое качество для ПК с хорошей видеокартой
 - ✅ Порядок и включение движков задаёте вы; автоматическое переключение: если движок не может обработать фразу (нет ключа или модели, исчерпан лимит, нет интернета), её обрабатывает следующий
-- ✅ Речь обрабатывается, только пока оверлей с субтитрами виден в OBS или идёт тест, запущенный в настройках
+- ✅ Речь обрабатывается, только пока оверлей с субтитрами в эфире или идёт тест, запущенный в настройках
 - ✅ **Строка на лету**: текст набирается, пока человек говорит, и становится окончательным в конце фразы — удобно для длинной речи (Vosk или Whisper на видеокарте)
 
 ---
 
-## ✅ Available now / Уже есть — [v1.1.0](https://github.com/TiDaGo/KrogoshLab/releases/latest)
+## ✅ Available now / Уже есть — [v1.2.0](https://github.com/TiDaGo/KrogoshLab/releases/latest)
 
 EN <img src="https://flagcdn.com/20x15/us.png" width="20" height="15" alt="US">
-Visual overlay editor · text, rotating text, counters (Twitch / YouTube, summed or separate) · countdown timer · stopwatch with a global hotkey · chat · your own SVG backgrounds with per-layer effects · view rotation · templates (save your own widgets as templates) · active scene switching from the editor or the tray · start with Windows or with OBS / Streamlabs · English / Russian.
+Visual overlay editor · text, rotating text, counters (Twitch / YouTube, summed or separate) · countdown timer · stopwatch with a global hotkey · chat · your own SVG backgrounds with per-layer effects · view rotation · templates (save your own widgets as templates) · active scene switching from the editor or the tray · start with Windows or with your streaming program · English / Russian.
+
+**New in 1.2.0:** the **Keyboard & mouse** module, Twitch + YouTube chat in one feed, YouTube without an API key, SVG backgrounds as editable files, hide / lock widgets, light overlays for heavy games, templates sized for 1920×1080 with text of at least 20 px.
 
 **New in 1.1.0:** modules and themes (choose them in the installer or in *Settings → Modules*), the **Now playing (Spotify)** module, the **Live subtitles RU ⇄ EN** module (v0.1.34), the **Crimson** theme.
 
 Support the project: **[Boosty](https://boosty.to/krogosh/donate)**
 
 RU <img src="https://flagcdn.com/20x15/ru.png" width="20" height="15" alt="RU">
-Визуальный редактор оверлеев · тексты, сменяющиеся тексты, счётчики (Twitch / YouTube, суммой или по отдельности) · таймер обратного отсчёта · секундомер с глобальной клавишей · чат · свои SVG-фоны с эффектами по слоям · ротация видов · шаблоны (свои виджеты можно сохранить как шаблон) · переключение активной сцены из редактора или трея · автозапуск с Windows или с OBS / Streamlabs · английский / русский.
+Визуальный редактор оверлеев · тексты, сменяющиеся тексты, счётчики (Twitch / YouTube, суммой или по отдельности) · таймер обратного отсчёта · секундомер с глобальной клавишей · чат · свои SVG-фоны с эффектами по слоям · ротация видов · шаблоны (свои виджеты можно сохранить как шаблон) · переключение активной сцены из редактора или трея · автозапуск с Windows или с программой для стрима · английский / русский.
+
+**Новое в 1.2.0:** модуль **«Клавиатура и мышь»**, чат Twitch + YouTube одной лентой, YouTube без ключа API, SVG-фоны — файлы, которые можно править, скрытие и закрепление виджетов, лёгкие оверлеи для тяжёлых игр, шаблоны под 1920×1080 с текстом не меньше 20 px.
 
 **Новое в 1.1.0:** модули и темы (выбираются в установщике или в «Настройки → Модули»), модуль **«Сейчас играет (Spotify)»**, модуль **«Живые субтитры RU ⇄ EN»** (v0.1.34), тема **Crimson**.
 
