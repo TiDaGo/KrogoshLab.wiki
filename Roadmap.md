@@ -112,10 +112,12 @@ RU <img src="https://flagcdn.com/20x15/ru.png" width="20" height="15" alt="RU">
 
 ---
 
-## ✅ Available now / Уже есть — [v1.2.0](https://github.com/TiDaGo/KrogoshLab/releases/latest)
+## ✅ Available now / Уже есть — [v1.2.1](https://github.com/TiDaGo/KrogoshLab/releases/latest)
 
 EN <img src="https://flagcdn.com/20x15/us.png" width="20" height="15" alt="US">
 Visual overlay editor · text, rotating text, counters (Twitch / YouTube, summed or separate) · countdown timer · stopwatch with a global hotkey · chat · your own SVG backgrounds with per-layer effects · view rotation · templates (save your own widgets as templates) · active scene switching from the editor or the tray · start with Windows or with your streaming program · English / Russian.
+
+**New in 1.2.1:** a notice about new versions in the tray and in *Settings → General → Updates*.
 
 **New in 1.2.0:** the **Keyboard & mouse** module, Twitch + YouTube chat in one feed, YouTube without an API key, SVG backgrounds as editable files, hide / lock widgets, light overlays for heavy games, templates sized for 1920×1080 with text of at least 20 px.
 
@@ -125,6 +127,8 @@ Support the project: **[Boosty](https://boosty.to/krogosh/donate)**
 
 RU <img src="https://flagcdn.com/20x15/ru.png" width="20" height="15" alt="RU">
 Визуальный редактор оверлеев · тексты, сменяющиеся тексты, счётчики (Twitch / YouTube, суммой или по отдельности) · таймер обратного отсчёта · секундомер с глобальной клавишей · чат · свои SVG-фоны с эффектами по слоям · ротация видов · шаблоны (свои виджеты можно сохранить как шаблон) · переключение активной сцены из редактора или трея · автозапуск с Windows или с программой для стрима · английский / русский.
+
+**Новое в 1.2.1:** уведомление о новых версиях в трее и в «Настройки → Общие → Обновления».
 
 **Новое в 1.2.0:** модуль **«Клавиатура и мышь»**, чат Twitch + YouTube одной лентой, YouTube без ключа API, SVG-фоны — файлы, которые можно править, скрытие и закрепление виджетов, лёгкие оверлеи для тяжёлых игр, шаблоны под 1920×1080 с текстом не меньше 20 px.
 

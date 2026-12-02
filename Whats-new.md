@@ -1,3 +1,11 @@
+## 1.2.1
+
+EN <img src="https://flagcdn.com/20x15/us.png" width="20" height="15" alt="US">
+- **New version notice**: KrogosLab checks the latest release on GitHub after start and every 6 hours. When a new version is out, the tray icon shows a notice once (click it to open the download page) and the tray menu gets *Update available* at the top; module and theme updates are reported the same way and lead to *Settings → Modules*. *Settings → General → Updates* shows the status, has *Check now* and a switch to turn the automatic check off. Nothing is downloaded or installed by itself.
+
+RU <img src="https://flagcdn.com/20x15/ru.png" width="20" height="15" alt="RU">
+- **Уведомление о новой версии**: KrogosLab проверяет последний выпуск на GitHub после запуска и раз в 6 часов. Когда выходит новая версия, значок в трее один раз показывает уведомление (щелчок открывает страницу загрузки), а вверху меню трея появляется «Доступно обновление»; об обновлениях модулей и тем сообщается так же — с переходом в «Настройки → Модули». В «Настройки → Общие → Обновления» видно состояние, есть кнопка «Проверить сейчас» и выключатель автоматической проверки. Сам KrogosLab ничего не скачивает и не устанавливает.
+
 ## 1.2.0
 
 EN <img src="https://flagcdn.com/20x15/us.png" width="20" height="15" alt="US">
